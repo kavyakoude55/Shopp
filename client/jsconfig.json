@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./",              // 👈 tells VS Code where the root is
+    "paths": {
+      "@/*": ["src/*"]           // no "./" needed here
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}
